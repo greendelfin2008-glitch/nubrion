@@ -23,7 +23,7 @@ const description =
 
 export const metadata: Metadata = {
   // makes the og:image URL absolute, which WhatsApp and Messenger require
-  metadataBase: new URL("https://nubrion.cz"),
+  metadataBase: new URL("https://www.nubrion.cz"),
   title,
   description,
   openGraph: {
