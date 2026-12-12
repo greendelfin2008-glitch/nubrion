@@ -14,9 +14,10 @@
   --color-gold-line: rgb(217 164 65 / 0.35);
   --color-gold-soft: rgb(217 164 65 / 0.14);
 
-  --font-head: var(--font-bricolage), system-ui, sans-serif;
+  --font-head: var(--font-inter-src), system-ui, sans-serif;
   --font-body: var(--font-geist), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-inter: var(--font-inter-src), system-ui, sans-serif;
 
   /* Type scale: every size on the page comes from here (fluid between phone and big monitor).
      Labels, nav, console and small print use Tailwind's text-sm (14px), the floor. */

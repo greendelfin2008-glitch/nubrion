@@ -151,7 +151,7 @@ export default function HeroDemo({ onShape }: { onShape: (s: OrbShape) => void }
     <div
       ref={root}
       data-hero="demo"
-      className="relative w-full rounded-2xl border border-white/10 bg-ink/80 shadow-[0_40px_100px_-30px_rgba(0,0,0,.8),inset_0_1px_0_rgba(255,255,255,.05)] backdrop-blur-xl"
+      className="relative w-full rounded-2xl font-inter border border-white/10 bg-ink/80 shadow-[0_40px_100px_-30px_rgba(0,0,0,.8),inset_0_1px_0_rgba(255,255,255,.05)] backdrop-blur-xl"
     >
       <div role="tablist" aria-label="Ukázky" className="grid grid-cols-3 border-b border-white/10">
         {SCENARIOS.map((sc, i) => {
@@ -181,14 +181,14 @@ export default function HeroDemo({ onShape }: { onShape: (s: OrbShape) => void }
 
       <div className="p-4 sm:p-5 2xl:p-7">
         <div className="mb-4 flex items-baseline justify-between gap-3">
-          <p className="font-head text-h4 font-semibold">{s.task}</p>
+          <p className="text-h4 font-semibold">{s.task}</p>
           <span className="inline-flex shrink-0 items-center gap-1.5 text-sm text-muted">
             <i className={`h-1.5 w-1.5 rounded-full ${done ? "bg-text/40" : "animate-[blink_1.2s_infinite] bg-gold"}`} />
             {start === null ? "čeká" : done ? "hotovo" : "pracuje"}
           </span>
         </div>
 
-        <ol className="min-h-[148px] space-y-2 font-mono text-sm lg:min-h-[116px] 2xl:space-y-2.5" aria-live="polite">
+        <ol className="min-h-[148px] space-y-2 tabular-nums text-sm lg:min-h-[116px] 2xl:space-y-2.5" aria-live="polite">
           {s.lines.map((l, i) => {
             const t = elapsed - (FIRST + i * GAP);
             if (t < 0) return null;
