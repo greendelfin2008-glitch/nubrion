@@ -4,3 +4,4 @@ next-env.d.ts
 .claude/
 .DS_Store
 tsconfig.tsbuildinfo
+.env*.local

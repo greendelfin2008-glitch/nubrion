@@ -15,8 +15,8 @@ const SCENARIOS: Scenario[] = [
     lines: [
       { text: "Nový e-mail: poptávka od Novák Stavby", detail: "08:42" },
       { text: "Rozpoznáno: 40 ks, dodání do pátku", detail: "0,4 s" },
-      { text: "Předáno obchodu s vysokou prioritou", detail: "Jana K." },
-      { text: "Volný termín v kalendáři: čt 14:00", detail: "Outlook" },
+      { text: "Označeno jako obchod s vysokou prioritou", detail: "Jana K." },
+      { text: "Volný termín v kalendáři: čt 14:00 na návrh konzultace", detail: "Outlook" },
     ],
     result: (
       <>
@@ -36,7 +36,7 @@ const SCENARIOS: Scenario[] = [
       { text: "Načteno 12 480 řádků ze 3 exportů", detail: "CSV, XLSX" },
       { text: "Sjednoceny formáty dat a měn", detail: "38 oprav" },
       { text: "Nalezeno 214 duplicitních položek", detail: "označeno" },
-      { text: "Report podle středisek je hotový", detail: "4 s" },
+      { text: "Report podle středisek je hotový", detail: "8 s" },
     ],
     result: (
       <div className="grid grid-cols-[56px_1fr_auto] items-center gap-x-3 gap-y-2 text-sm">
@@ -45,7 +45,7 @@ const SCENARIOS: Scenario[] = [
         <span className="text-muted">asi 6 h</span>
         <span className="text-text">S AI</span>
         <span className="h-1.5 w-[3%] min-w-1.5 origin-left animate-[grow_.8s_cubic-bezier(.16,1,.3,1)] rounded-full bg-gold" />
-        <span className="text-gold">4 s</span>
+        <span className="text-gold">asi 8 s</span>
       </div>
     ),
   },
@@ -53,12 +53,12 @@ const SCENARIOS: Scenario[] = [
     key: "infra",
     tab: "Servery",
     shape: "servers",
-    task: "Odpověz z interních dokumentů",
+    task: "Zpracuj smlouvy s citlivými údaji",
     lines: [
-      { text: "Model běží na serveru ve vaší firmě", detail: "lokálně" },
-      { text: "Připojeno k ERP a sdílenému disku", detail: "interní síť" },
-      { text: "Dotaz: otevřené zakázky nad 500 tis.", detail: "" },
-      { text: "Odpověď sestavena z 9 dokumentů", detail: "1,2 s" },
+      { text: "Načteno 86 smluv ze sdíleného disku", detail: "interní síť" },
+      { text: "Rodná čísla a účty skryty", detail: "312 údajů" },
+      { text: "Zpracováno na vašem serveru", detail: "bez cloudu" },
+      { text: "Shrnutí rizik je hotové", detail: "11 s" },
     ],
     result: (
       <p className="flex items-center gap-2 text-body text-text/90">
@@ -66,7 +66,7 @@ const SCENARIOS: Scenario[] = [
           <rect x="4" y="11" width="16" height="10" rx="2" />
           <path d="M8 11V7a4 4 0 0 1 8 0v4" />
         </svg>
-        Žádná data neopustila vaši síť.
+        Ani jeden údaj neopustil vaši síť. Vše je zapsáno v auditním logu.
       </p>
     ),
   },
@@ -151,7 +151,7 @@ export default function HeroDemo({ onShape }: { onShape: (s: OrbShape) => void }
     <div
       ref={root}
       data-hero="demo"
-      className="relative w-full rounded-2xl border border-white/10 bg-ink/80 shadow-[0_40px_100px_-30px_rgba(0,0,0,.8),inset_0_1px_0_rgba(255,255,255,.05)] backdrop-blur-xl"
+      className="relative w-full rounded-2xl font-inter border border-white/10 bg-ink/80 shadow-[0_40px_100px_-30px_rgba(0,0,0,.8),inset_0_1px_0_rgba(255,255,255,.05)] backdrop-blur-xl"
     >
       <div role="tablist" aria-label="Ukázky" className="grid grid-cols-3 border-b border-white/10">
         {SCENARIOS.map((sc, i) => {
@@ -181,14 +181,14 @@ export default function HeroDemo({ onShape }: { onShape: (s: OrbShape) => void }
 
       <div className="p-4 sm:p-5 2xl:p-7">
         <div className="mb-4 flex items-baseline justify-between gap-3">
-          <p className="font-head text-h4 font-semibold">{s.task}</p>
+          <p className="text-h4 font-semibold">{s.task}</p>
           <span className="inline-flex shrink-0 items-center gap-1.5 text-sm text-muted">
             <i className={`h-1.5 w-1.5 rounded-full ${done ? "bg-text/40" : "animate-[blink_1.2s_infinite] bg-gold"}`} />
             {start === null ? "čeká" : done ? "hotovo" : "pracuje"}
           </span>
         </div>
 
-        <ol className="min-h-[148px] space-y-2 font-mono text-sm lg:min-h-[116px] 2xl:space-y-2.5" aria-live="polite">
+        <ol className="min-h-[148px] space-y-2 tabular-nums text-sm lg:min-h-[116px] 2xl:space-y-2.5" aria-live="polite">
           {s.lines.map((l, i) => {
             const t = elapsed - (FIRST + i * GAP);
             if (t < 0) return null;
