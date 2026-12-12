@@ -21,7 +21,7 @@
 
   /* Type scale: every size on the page comes from here (fluid between phone and big monitor).
      Labels, nav, console and small print use Tailwind's text-sm (14px), the floor. */
-  --text-display: clamp(2.75rem, 0.9rem + 5vw, 7rem); /* hero headline 44 → 112 */
+  --text-display: clamp(2.625rem, 0.85rem + 4.75vw, 6.625rem); /* hero headline 42 → 106 */
   --text-display--line-height: 0.95;
   --text-display--letter-spacing: -0.045em;
   --text-h2: clamp(2rem, 1.3rem + 2vw, 3.25rem); /* section headlines 32 → 52 */
