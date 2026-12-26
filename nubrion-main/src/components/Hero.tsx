@@ -45,7 +45,7 @@ export default function Hero() {
         .add('[data-hero="title"]', { opacity: [0, 1], duration: 300 }, 400)
         .add('[data-hero="lead"]', { opacity: [0, 1], y: [16, 0], duration: 1200 }, 1500)
         .add('[data-hero="actions"]', { opacity: [0, 1], y: [16, 0], duration: 1200 }, 1650)
-        .add('[data-hero="demo"]', { opacity: [0, 1], y: [30, 0], ease: spring({ bounce: 0.2, duration: 1000 }) }, 1300)
+        .add('[data-hero="demo"]', { opacity: [0, 1], y: [30, 0], ease: spring({ bounce: 0.2, duration: 1000 }) }, 325)
         .add('[data-hero="hint"]', { opacity: [0, 1], duration: 1000 }, 2600);
     });
 

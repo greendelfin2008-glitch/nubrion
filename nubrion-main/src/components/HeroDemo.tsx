@@ -44,7 +44,7 @@ const SCENARIOS: Scenario[] = [
         <span className="h-1.5 rounded-full bg-white/15" />
         <span className="text-muted">asi 6 h</span>
         <span className="text-text">S AI</span>
-        <span className="h-1.5 w-[3%] min-w-1.5 origin-left animate-[grow_.8s_cubic-bezier(.16,1,.3,1)] rounded-full bg-gold" />
+        <span className="h-1.5 w-[3%] min-w-1.5 origin-left animate-[grow_.2s_cubic-bezier(.16,1,.3,1)] rounded-full bg-gold" />
         <span className="text-gold">asi 8 s</span>
       </div>
     ),
@@ -72,14 +72,14 @@ const SCENARIOS: Scenario[] = [
   },
 ];
 
-const FIRST = 350;
-const GAP = 1600;
-const CHAR = 16;
-const WORK = 600;
+const FIRST = 90;
+const GAP = 400;
+const CHAR = 4;
+const WORK = 150;
 const HOLD = 8000;
-const INTRO = 2300;
+const INTRO = 575;
 
-const resultAt = (s: Scenario) => FIRST + s.lines.length * GAP + 250;
+const resultAt = (s: Scenario) => FIRST + s.lines.length * GAP + 60;
 const endAt = (s: Scenario) => resultAt(s) + HOLD;
 
 /** A live "agent console": pick a task and watch it being handled step by step. */
@@ -210,7 +210,7 @@ export default function HeroDemo({ onShape }: { onShape: (s: OrbShape) => void }
                   {chars < l.text.length && <span className="ml-px inline-block h-[1em] w-[6px] translate-y-[2px] bg-gold/80" />}
                 </span>
                 {l.detail && (
-                  <span className={`shrink-0 text-muted transition-opacity duration-500 ${ok ? "opacity-100" : "opacity-0"}`}>{l.detail}</span>
+                  <span className={`shrink-0 text-muted transition-opacity duration-150 ${ok ? "opacity-100" : "opacity-0"}`}>{l.detail}</span>
                 )}
               </li>
             );
@@ -219,7 +219,7 @@ export default function HeroDemo({ onShape }: { onShape: (s: OrbShape) => void }
 
         <div
           key={`${s.key}-${start}`}
-          className={`mt-4 rounded-xl border border-gold-line bg-gold/[0.06] p-3.5 transition-[opacity,transform] duration-700 ease-[cubic-bezier(.16,1,.3,1)] ${done ? "opacity-100" : "translate-y-2 opacity-0"}`}
+          className={`mt-4 rounded-xl border border-gold-line bg-gold/[0.06] p-3.5 transition-[opacity,transform] duration-200 ease-[cubic-bezier(.16,1,.3,1)] ${done ? "opacity-100" : "translate-y-2 opacity-0"}`}
         >
           {s.result}
         </div>
