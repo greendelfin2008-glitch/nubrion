@@ -97,7 +97,7 @@ export default function FeatureToggle() {
         </div>
       </div>
 
-      {/* the companion orb drops in here: server rack or cloud */}
+      {/* particle shape: server rack or cloud */}
       <div aria-hidden="true" className="relative order-first aspect-square w-full max-w-[240px] justify-self-center md:order-none lg:max-w-[340px]">
         <div className="absolute inset-[6%] rounded-[48px] border border-gold-line bg-[radial-gradient(closest-side,rgb(217_164_65/.12),transparent),linear-gradient(145deg,#232c3b,#141a23)] shadow-[0_40px_80px_rgba(0,0,0,.45),inset_0_1px_0_rgba(255,255,255,.06)]" />
         <div data-orb={mode === "local" ? "servers" : "cloud"} className="absolute inset-[16%]" />

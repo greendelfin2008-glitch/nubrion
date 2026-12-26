@@ -9,7 +9,7 @@ const wrap = "mx-auto w-full max-w-[1200px] px-4 sm:px-8 2xl:max-w-[1440px]";
 /* ---------------- Co děláme ---------------- */
 export function Intro() {
   return (
-    <section id="co-delame" className="py-20 lg:py-28">
+    <section id="co-delame" className="py-14 lg:py-20">
       <div className={wrap}>
         <div data-reveal className="max-w-[720px]">
           <span className="eyebrow">Co děláme</span>
@@ -27,7 +27,7 @@ export function Intro() {
 /* ---------------- Oblasti ---------------- */
 export function Services() {
   return (
-    <section id="oblasti" className="pb-20 pt-10 lg:pb-28">
+    <section id="oblasti" className="pb-14 pt-10 lg:pb-20">
       <div className={wrap}>
         <span data-reveal className="eyebrow">Čtyři oblasti</span>
         <Statement
@@ -49,7 +49,7 @@ const steps = [
 
 export function Steps() {
   return (
-    <section id="prubeh" className="pb-20 pt-10 lg:pb-28">
+    <section id="prubeh" className="pb-14 pt-10 lg:pb-20">
       <div className={wrap}>
         <div className="grid items-center gap-8 lg:grid-cols-[1fr_220px]">
           <div>
@@ -104,7 +104,7 @@ const faqs = [
 
 export function Faq() {
   return (
-    <section id="otazky" className="pb-20 pt-10 lg:pb-28">
+    <section id="otazky" className="pb-14 pt-10 lg:pb-20">
       <div className={`${wrap} grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16`}>
         <div data-reveal>
           <span className="eyebrow">Časté otázky</span>
@@ -138,7 +138,7 @@ export function Faq() {
 /* ---------------- CTA ---------------- */
 export function Cta() {
   return (
-    <section id="kontakt" className="pb-24">
+    <section id="kontakt" className="pb-16">
       <div className={wrap}>
         <div
           data-reveal
@@ -169,7 +169,7 @@ export function Cta() {
               </p>
             </div>
           </div>
-          {/* the companion orb lands here as an envelope on its way to the footer logo */}
+          {/* particle envelope */}
           <div data-orb="mail" aria-hidden="true" className="order-first mx-auto -mb-4 aspect-square w-[150px] sm:w-[220px] md:order-none md:mb-0 md:w-full md:max-w-[360px]" />
         </div>
       </div>
@@ -191,7 +191,7 @@ export function Footer() {
         <div className="grid grid-cols-2 gap-8 pb-12 md:grid-cols-[1.6fr_1fr_1fr_1fr]">
           <div className="col-span-2 md:col-span-1">
             <a href="#top" className="flex items-center gap-4 font-head text-h4 font-semibold">
-              {/* the companion orb settles here and becomes the mark */}
+              {/* particle version of the mark */}
               <span data-orb="logo" aria-hidden="true" className="block h-[84px] w-[84px]" />
               Nubrion
             </a>

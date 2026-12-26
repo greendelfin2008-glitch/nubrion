@@ -39,7 +39,7 @@ const services: { tag: string; demo: string; shape: OrbShape; title: string; tex
 ];
 
 /**
- * Four areas as tall rows. On desktop the companion orb sits in a sticky slot
+ * Four areas as tall rows. On desktop one orb sits in a sticky slot
  * at mid-screen and takes the shape of the row that crosses the middle; on
  * mobile every row has its own small slot.
  */
@@ -97,7 +97,7 @@ export default function ServicesList() {
               rows.current[i] = el;
             }}
             data-reveal
-            className="group relative border-t border-white/10 py-10 last:border-b lg:flex lg:min-h-[60svh] lg:flex-col lg:justify-center lg:py-16"
+            className="group relative border-t border-white/10 py-10 last:border-b lg:flex lg:min-h-[42svh] lg:flex-col lg:justify-center lg:py-12"
           >
             <span
               aria-hidden="true"
