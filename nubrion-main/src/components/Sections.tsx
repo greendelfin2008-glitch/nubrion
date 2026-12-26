@@ -86,7 +86,7 @@ const faqs = [
   },
   {
     q: "Kde budou naše data?",
-    a: "Tam, kde je chcete mít. Citlivá data mohou zůstat na serveru ve vaší firmě, jinde dává smysl cloud. Variantu vybíráme podle citlivosti dat, výkonu a rozpočtu.",
+    a: "Tam, kde je chcete mít. Citlivá data mohou zůstat na serveru ve vaší firmě, jinde dává smysl cloud. Máme také vlastní zabezpečený server, který můžeme pro vaše řešení využít. Variantu vybíráme podle citlivosti dat, výkonu a rozpočtu.",
   },
   {
     q: "Potřebujeme vlastní IT tým?",
@@ -94,7 +94,15 @@ const faqs = [
   },
   {
     q: "S jakými nástroji umíte AI propojit?",
-    a: "Typicky s e-mailem a Outlookem, kalendářem, sdílenými disky, exporty z účetnictví (CSV, XLSX) nebo s ERP. Na konzultaci projdeme, co používáte vy.",
+    a: [
+      "E-mail a kalendář: Outlook, Gmail, Microsoft 365, Google Workspace.",
+      "Komunikace: Microsoft Teams, Slack, WhatsApp Business.",
+      "Dokumenty: SharePoint, OneDrive, Google Disk, firemní síťové disky, PDF a skeny.",
+      "Tabulky a data: Excel, Google Tabulky, CSV, SQL databáze.",
+      "Účetnictví a ERP: Pohoda, Money, ABRA, Helios, Fakturoid, iDoklad.",
+      "CRM a obchod: Raynet, HubSpot, Pipedrive, Shoptet.",
+      "A další systémy, které mají API nebo umí export. U některých záleží na verzi nebo tarifu. Na konzultaci projdeme, co používáte vy.",
+    ].join("\n"),
   },
   {
     q: "Jak začít?",
@@ -126,7 +134,7 @@ export function Faq() {
                   <path d="M8 2v12M2 8h12" />
                 </svg>
               </summary>
-              <p className="max-w-[60ch] pb-6 text-body text-muted">{a}</p>
+              <p className="max-w-[60ch] whitespace-pre-line pb-6 text-body text-muted">{a}</p>
             </details>
           ))}
         </div>
